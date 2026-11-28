@@ -1,62 +1,86 @@
 using UnityEngine;
 
+// Author: Thay
+// Created: 27-11-2026
+// Description: Physics-based object grabbing.
+// DONT FORGET TO ADD AN AUTHOR AND DATE WHEN YOU MAKE A SCRIPT NEXT TIME! >:/
+
+// Modified by: Salem (28-11-2026)
+// Replaced direct Transform movement with TargetJoint2D. Objects now react to physics, retain momentum,and can be dragged using spring forces.
+
+[RequireComponent(typeof(Rigidbody2D))]
 public class Grab : MonoBehaviour, IGrabbable
 {
-    Rigidbody2D rb;
-    float originalGravity;
-    Vector3 grabOffset;
-    public Camera arenaCamera;
-    void Start()
-    {
-        rb = GetComponent<Rigidbody2D>();
-        originalGravity = rb.gravityScale;
-    }
+    [Header("References")]
+    [SerializeField] private Camera arenaCamera;
+
+    [Header("Grab Physics")]
+    [SerializeField] private float maxGrabForce = 1000f;
+    [SerializeField] private float springFrequency = 5f;
+    [SerializeField, Range(0f, 1f)]
+    private float dampingRatio = 0.7f;
+
+    private TargetJoint2D grabJoint;
 
     void IGrabbable.Grab()
     {
+        if (arenaCamera == null || grabJoint != null)
+            return;
 
-        rb.linearVelocity = Vector2.zero;   
-        rb.gravityScale = 0f;
+        Vector2 mousePosition = GetMouseWorldPosition();
+
+        grabJoint = gameObject.AddComponent<TargetJoint2D>();
+
+        grabJoint.autoConfigureTarget = false;
+        grabJoint.anchor =
+            transform.InverseTransformPoint(mousePosition);
+
+        grabJoint.target = mousePosition;
+        grabJoint.maxForce = maxGrabForce;
+        grabJoint.frequency = springFrequency;
+        grabJoint.dampingRatio = dampingRatio;
     }
 
     public void UnGrab()
     {
-        rb.gravityScale = originalGravity;
-    }
-
-    Vector2 MouseWorld()
-    {
-        return Camera.main.ScreenToWorldPoint(Input.mousePosition);
-    }
-
-    Vector3 GetMouseWorldPosition()
-    {
-        Vector3 mousePosition = Input.mousePosition;
-        mousePosition.z = arenaCamera.WorldToScreenPoint(transform.position).z;
-        return arenaCamera.ScreenToWorldPoint(mousePosition);
-    }
-
-    void OnMouseDown()
-    {
-        if (arenaCamera == null)
-        {
-            Debug.Log("Arena Camera is NOT ASSIGNED");
+        if (grabJoint == null)
             return;
-        }
 
-        // Work out how far the click was from the item's center
-        grabOffset = transform.position - GetMouseWorldPosition();
-        grabOffset.z = 0;   // never shift the item toward or away from the camera
+        Destroy(grabJoint);
+        grabJoint = null;
     }
 
-    void OnMouseDrag()
+    private void Update()
     {
-        if (arenaCamera == null) return;
-
-        // Move to the mouse, but keep the same gap from the click
-        transform.position = GetMouseWorldPosition() + grabOffset;
+        if (grabJoint != null)
+        {
+            grabJoint.target = GetMouseWorldPosition();
+        }
     }
-    void OnMouseUp()
+
+    private Vector2 GetMouseWorldPosition()
+    {
+        Vector3 mouse = Input.mousePosition;
+
+        mouse.z = Mathf.Abs(
+            arenaCamera.transform.position.z -
+            transform.position.z
+        );
+
+        return arenaCamera.ScreenToWorldPoint(mouse);
+    }
+
+    private void OnMouseDown()
+    {
+        ((IGrabbable)this).Grab();
+    }
+
+    private void OnMouseUp()
+    {
+        UnGrab();
+    }
+
+    private void OnDisable()
     {
         UnGrab();
     }
