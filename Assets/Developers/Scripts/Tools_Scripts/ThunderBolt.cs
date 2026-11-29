@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -84,7 +83,7 @@ public class Thunderbolt : MonoBehaviour
         }
 
         // Burn mark.
-        if (burnMarkPrefab != null && !collision.collider.CompareTag("NPC"))
+        if (burnMarkPrefab != null && !collision.collider.CompareTag("NPC") && !collision.collider.CompareTag("Tool"))
         {
             GameObject mark = Instantiate(
                 burnMarkPrefab,

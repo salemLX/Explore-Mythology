@@ -20,6 +20,7 @@ public class ArenaBounds2D : MonoBehaviour
     [Header("Invisible Barriers")]
     [SerializeField] private BoxCollider2D leftBarrier;
     [SerializeField] private BoxCollider2D rightBarrier;
+    [SerializeField] private BoxCollider2D topBarrier;
 
     [Header("Settings")]
     [SerializeField] private float thickness = 1f;
@@ -69,6 +70,19 @@ public class ArenaBounds2D : MonoBehaviour
                 center.y
             ),
             new Vector2(barrierThickness, height + 2f)
+        );
+
+        // Top invisible barrier
+        Resize(
+            topBarrier,
+            new Vector2(
+                center.x,
+                center.y + height / 2f + barrierThickness / 2f
+            ),
+            new Vector2(
+                width + barrierThickness * 2f,
+                barrierThickness
+            )
         );
 
         // Optional visible walls
