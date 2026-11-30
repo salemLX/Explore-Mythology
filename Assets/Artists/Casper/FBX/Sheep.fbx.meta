@@ -3,7 +3,17 @@ guid: 6336c1cf545d95d458e842f1d72dcdec
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Expression 1
+    second: {fileID: 2100000, guid: e5dedbe91855b974ba29d43d6e9551d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Face
+    second: {fileID: 2100000, guid: 8e57fbfd26632064d9e12d0bec8220b8, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

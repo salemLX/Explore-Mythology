@@ -317,6 +317,76 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3542619600310341736, guid: 04dca72a64dc124439c4e14561db25df, type: 3}
   m_PrefabInstance: {fileID: 448373589}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &455147326
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1597945688}
+    m_Modifications:
+    - target: {fileID: 540662377882293347, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: 'm_BlendShapeWeights.Array.data[0]'
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4705216543622050080, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_Name
+      value: Sheep
+      objectReference: {fileID: 0}
+    - target: {fileID: 4705216543622050080, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+--- !u!4 &455147327 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5334400684937866138, guid: 1b62a700f0f483442a592d6538c7f74c, type: 3}
+  m_PrefabInstance: {fileID: 455147326}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &459215756
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -598,6 +668,10 @@ PrefabInstance:
     - target: {fileID: 3819333485008794453, guid: fcfe0128f28f74542969839ff99367d4, type: 3}
       propertyPath: m_Name
       value: Cow - Small little guy 2 (Toon)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3819333485008794453, guid: fcfe0128f28f74542969839ff99367d4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4488733393684818415, guid: fcfe0128f28f74542969839ff99367d4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1042,6 +1116,10 @@ PrefabInstance:
     - target: {fileID: 4260041298947549950, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
       propertyPath: m_Name
       value: Little guy 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4260041298947549950, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1545,6 +1623,7 @@ Transform:
   - {fileID: 1254580536}
   - {fileID: 308936247}
   - {fileID: 993952764}
+  - {fileID: 455147327}
   m_Father: {fileID: 463357495}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1617742391
