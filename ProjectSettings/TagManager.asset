@@ -5,14 +5,15 @@ TagManager:
   serializedVersion: 3
   tags:
   - NPC
+  - Tool
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - 2D_Arena
   - Water
   - UI
-  - 
+  - 3D_Arena
   - 
   - 
   - 
