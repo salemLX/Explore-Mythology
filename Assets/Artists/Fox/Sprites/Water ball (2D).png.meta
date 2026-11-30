@@ -52,7 +52,7 @@ TextureImporter:
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 256
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteBorder: {x: 30, y: 15, z: 18, w: 48}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
@@ -154,7 +154,7 @@ TextureImporter:
     physicsShape: []
     bones: []
     spriteID: 60178aff9f0b96c48b90c9dba112f326
-    internalID: 0
+    internalID: 870785869
     vertices: []
     indices: 
     edges: []
