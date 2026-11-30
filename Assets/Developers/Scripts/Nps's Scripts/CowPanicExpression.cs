@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine;
 
 // Author: Salem
 // Created: 30-11-2026
