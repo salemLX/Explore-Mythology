@@ -241,6 +241,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Temple_StairsV1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8e28a316fea0ec447b1a4d2e281bae33, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -979,6 +983,76 @@ Transform:
   - {fileID: 7816118623564492477}
   m_Father: {fileID: 463357495}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &993952763
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1597945688}
+    m_Modifications:
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4260041298947549950, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+      propertyPath: m_Name
+      value: Little guy 3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+--- !u!4 &993952764 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3482800186885107780, guid: 42e32c3165d21444a8260e4a2f575989, type: 3}
+  m_PrefabInstance: {fileID: 993952763}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1086460917
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1470,6 +1544,7 @@ Transform:
   - {fileID: 6930572812092860840}
   - {fileID: 1254580536}
   - {fileID: 308936247}
+  - {fileID: 993952764}
   m_Father: {fileID: 463357495}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1617742391
