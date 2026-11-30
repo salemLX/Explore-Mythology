@@ -29,6 +29,7 @@ public abstract class NPCBase : MonoBehaviour, IPanicable
 
     [Header("Panic Visual")]
     [SerializeField] private GameObject panicIndicator;
+    public bool IsPanicking => isPanicking;
 
     protected NavMeshAgent agent;
     protected Vector3 spawnPosition;
