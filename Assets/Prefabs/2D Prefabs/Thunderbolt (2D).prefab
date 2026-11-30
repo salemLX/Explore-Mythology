@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 5352285009262967934}
   - component: {fileID: 1276292080681336882}
   - component: {fileID: 5838212438293012117}
-  - component: {fileID: 4421386747381445324}
   m_Layer: 0
   m_Name: Thunderbolt (2D)
   m_TagString: Untagged
@@ -347,16 +346,3 @@ MonoBehaviour:
   maxGrabForce: 1000
   springFrequency: 5
   dampingRatio: 0.7
---- !u!114 &4421386747381445324
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4647079158340788732}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4012bd0b4c18ad840b4b3871db839a85, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PortalItem2D
-  itemType: 0

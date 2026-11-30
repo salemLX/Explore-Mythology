@@ -70,12 +70,6 @@ public class Grab : MonoBehaviour, IGrabbable
         return arenaCamera.ScreenToWorldPoint(mouse);
     }
 
-    public void SetArenaCamera(Camera camera)
-    {
-        arenaCamera = camera;
-    }
-
-
     private void OnMouseDown()
     {
         ((IGrabbable)this).Grab();

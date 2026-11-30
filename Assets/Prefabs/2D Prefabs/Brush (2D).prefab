@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 6164695265086987364}
   - component: {fileID: 2590642217031757039}
   - component: {fileID: 6940120270915984143}
-  - component: {fileID: 589774157298722023}
   m_Layer: 0
   m_Name: Brush (2D)
   m_TagString: Untagged
@@ -251,16 +250,3 @@ PolygonCollider2D:
       - {x: 0.203125, y: -1.3867188}
       - {x: 0.2109375, y: -1.3632812}
   m_UseDelaunayMesh: 1
---- !u!114 &589774157298722023
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2797147603853617874}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4012bd0b4c18ad840b4b3871db839a85, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PortalItem2D
-  itemType: 1
