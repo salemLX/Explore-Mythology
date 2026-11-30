@@ -9,7 +9,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: IsPanickingIsPanicking
+    m_ConditionEvent: IsPanicking
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -3607755792949591244}
@@ -34,7 +34,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: IsPanickingIsPanicking
+    m_ConditionEvent: IsPanicking
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 409844292218520178}
@@ -71,7 +71,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 99d1673cc722cec4f9eeba582ea6bd29, type: 2}
+  m_Motion: {fileID: 7400000, guid: 6e4822d8621224049bbb6842a5950e16, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -126,7 +126,7 @@ AnimatorController:
   m_Name: SmallGuyPlaceHolder
   serializedVersion: 6
   m_AnimatorParameters:
-  - m_Name: IsPanickingIsPanicking
+  - m_Name: IsPanicking
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
@@ -167,7 +167,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 7400000, guid: 6e4822d8621224049bbb6842a5950e16, type: 2}
+  m_Motion: {fileID: 7400000, guid: 889454a7bc36eda40b302ebdff4531bc, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
