@@ -9,20 +9,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2325431051923173010, guid: da73a73c7eda3204e9955e5d7f32112a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 823cadd69ef1e5a4a84ac36ee0fa079e, type: 2}
+    - target: {fileID: 2325431051923173010, guid: da73a73c7eda3204e9955e5d7f32112a, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
-      objectReference: {fileID: -6478536213147159724, guid: bb48194394e5a8d448c845a560b8060a, type: 3}
+      objectReference: {fileID: 2100000, guid: 1c62637db6a99b847b441df456cb01d1, type: 2}
     - target: {fileID: 3462911752421037565, guid: da73a73c7eda3204e9955e5d7f32112a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.0304165
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3462911752421037565, guid: da73a73c7eda3204e9955e5d7f32112a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.08794522
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3462911752421037565, guid: da73a73c7eda3204e9955e5d7f32112a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 4.86933
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3462911752421037565, guid: da73a73c7eda3204e9955e5d7f32112a, type: 3}
       propertyPath: m_LocalRotation.w
