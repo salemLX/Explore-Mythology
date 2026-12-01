@@ -2446,6 +2446,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Temple base + walls
       objectReference: {fileID: 0}
+    - target: {fileID: 5183448135812973601, guid: 92bc03061928a0a42854eefdf310fb8b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5522712977771028123, guid: 92bc03061928a0a42854eefdf310fb8b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
