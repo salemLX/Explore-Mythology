@@ -500,6 +500,57 @@ Transform:
   - {fileID: 171742172}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1431168813 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4187144428891554091, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
+  m_PrefabInstance: {fileID: 5565617041340984506}
+  m_PrefabAsset: {fileID: 0}
+--- !u!61 &1431168819
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1431168813}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.054323554, y: 0.016297817}
+  m_SpriteTilingProperty:
+    border: {x: 0.15234375, y: 0.91796875, z: 0.21875, w: 0.8828125}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 4, y: 4}
+    newSize: {x: 4, y: 4}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.6469, y: 2.1856132}
+  m_EdgeRadius: 0
 --- !u!1 &1679921952
 GameObject:
   m_ObjectHideFlags: 0
@@ -512,6 +563,7 @@ GameObject:
   - component: {fileID: 1679921954}
   - component: {fileID: 1679921956}
   - component: {fileID: 1679921957}
+  - component: {fileID: 1679921958}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -650,6 +702,22 @@ MonoBehaviour:
   topBarrier: {fileID: 1748613326}
   thickness: 1
   barrierThickness: 1
+--- !u!114 &1679921958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1679921952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43c3b290e8bf3a2458919dec9ff596eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MultiTouchGrabInput
+  arenaCamera: {fileID: 1679921954}
+  grabbableLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
 --- !u!1 &1748613324
 GameObject:
   m_ObjectHideFlags: 0
@@ -1064,7 +1132,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4187144428891554091, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1431168819}
   m_SourcePrefab: {fileID: 100100000, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

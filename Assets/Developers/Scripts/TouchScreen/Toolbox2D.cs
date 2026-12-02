@@ -83,14 +83,13 @@ public class Toolbox2D : MonoBehaviour
             itemsPanel.SetActive(false);
     }
 
-    private void OnMouseDown()
+    public void ToggleToolbox()
     {
         if (isAnimating)
             return;
 
         StartCoroutine(AnimateToolbox(!isOpen));
     }
-
 
     private IEnumerator AnimateToolbox(bool opening)
     {

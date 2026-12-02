@@ -9,10 +9,10 @@ public class ToolboxItemButton2D : MonoBehaviour
 {
     [SerializeField] private Toolbox2D toolbox;
     [SerializeField] private GameObject itemPrefab;
-
-    private void OnMouseDown()
+    public void SelectItem()
     {
         if (toolbox != null)
             toolbox.SpawnItem(itemPrefab);
     }
+
 }
