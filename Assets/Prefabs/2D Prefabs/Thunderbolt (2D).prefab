@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1276292080681336882}
   - component: {fileID: 5838212438293012117}
   - component: {fileID: 4421386747381445324}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Thunderbolt (2D)
   m_TagString: Untagged
   m_Icon: {fileID: 0}

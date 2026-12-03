@@ -10,6 +10,7 @@ using UnityEngine.AI;
 [RequireComponent(typeof(NavMeshAgent))]
 public abstract class NPCBase : MonoBehaviour, IPanicable
 {
+    private static readonly int SpeedHash = Animator.StringToHash("Speed");
     [Header("NPC Settings")]
     [SerializeField] protected float moveSpeed = 1.5f;
 
@@ -79,7 +80,7 @@ public abstract class NPCBase : MonoBehaviour, IPanicable
             UpdateBehaviour();
 
         if (animator != null)
-            animator.SetFloat("Speed", agent.velocity.magnitude);
+            animator.SetFloat(SpeedHash, agent.velocity.magnitude);
     }
 
     protected abstract void UpdateBehaviour();

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2590642217031757039}
   - component: {fileID: 6940120270915984143}
   - component: {fileID: 589774157298722023}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Brush (2D)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
