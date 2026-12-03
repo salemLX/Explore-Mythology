@@ -11,4 +11,5 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/2D Scenes/Tests_2D Arena.unity
     guid: 47397590ec78e7e4ab51a0649895de66
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: d8145c08f19d53245a79e08d32ae6f3f, type: 2}
