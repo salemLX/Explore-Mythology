@@ -666,7 +666,7 @@ MonoBehaviour:
   m_StopNaN: 0
   m_Dithering: 0
   m_ClearDepth: 1
-  m_AllowXRRendering: 1
+  m_AllowXRRendering: 0
   m_AllowHDROutput: 1
   m_UseScreenCoordOverride: 0
   m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
@@ -1008,6 +1008,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.011
       objectReference: {fileID: 0}
+    - target: {fileID: 2180828252113278921, guid: 614e198c8fc58064bad9e44d61ccb779, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 2255556271145475171, guid: 614e198c8fc58064bad9e44d61ccb779, type: 3}
       propertyPath: m_LocalPosition.x
       value: -40.83436
@@ -1053,8 +1057,16 @@ PrefabInstance:
       value: 2D_Portal
       objectReference: {fileID: 0}
     - target: {fileID: 7536336951170060307, guid: 614e198c8fc58064bad9e44d61ccb779, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7536336951170060307, guid: 614e198c8fc58064bad9e44d61ccb779, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7814965501802069824, guid: 614e198c8fc58064bad9e44d61ccb779, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8393962907666476340, guid: 614e198c8fc58064bad9e44d61ccb779, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1077,6 +1089,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1172346020353108317, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 4187144428891554091, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
       propertyPath: m_Name
       value: Toolbag
@@ -1085,6 +1101,10 @@ PrefabInstance:
       propertyPath: arenaCamera
       value: 
       objectReference: {fileID: 1679921954}
+    - target: {fileID: 5081598198708604067, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 6203586220483984904, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
       propertyPath: m_LocalPosition.x
       value: 41.27
@@ -1125,10 +1145,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6592496101927730481, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 6998765271358700860, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
       propertyPath: arenaCamera
       value: 
       objectReference: {fileID: 1679921954}
+    - target: {fileID: 8888695344069299814, guid: b90b11bc46c9f324ca617296d8513e62, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

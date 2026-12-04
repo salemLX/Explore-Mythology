@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1816602211871401533}
   - component: {fileID: 7593785564321861424}
   - component: {fileID: 150434032141391301}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube (3)
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -124,7 +124,7 @@ GameObject:
   - component: {fileID: 1910218384938158342}
   - component: {fileID: 601158117360181089}
   - component: {fileID: 7944288682164149327}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube (2)
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -241,7 +241,8 @@ GameObject:
   - component: {fileID: 3779007030408853334}
   - component: {fileID: 7059004869797494645}
   - component: {fileID: 4285048901464811415}
-  m_Layer: 0
+  - component: {fileID: 1710390672716621108}
+  m_Layer: 6
   m_Name: SmallGuyPlaceHolder
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -494,6 +495,23 @@ MonoBehaviour:
   hopFrequency: 1.5
   transitionSpeed: 8
   minMoveSpeed: 0.1
+--- !u!114 &1710390672716621108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2508316294042749397}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d57193df8279ac48a797b322dfde8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCMovementHop
+  visualRoot: {fileID: 4651162797747652910}
+  hopHeight: 0.15
+  hopFrequency: 2.5
+  transitionSpeed: 8
+  minMoveSpeed: 0.1
 --- !u!1 &6672762510279921149
 GameObject:
   m_ObjectHideFlags: 0
@@ -504,7 +522,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7435384943118900018}
   - component: {fileID: 1236037514628843246}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Exclemation mark (2D)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -595,7 +613,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4651162797747652910}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -634,7 +652,7 @@ GameObject:
   - component: {fileID: 3292961238843272890}
   - component: {fileID: 344790414529888783}
   - component: {fileID: 2205973067952278086}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube (1)
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -746,7 +764,7 @@ GameObject:
   - component: {fileID: 3970609009681063305}
   - component: {fileID: 354071761219299020}
   - component: {fileID: 8429040511048880556}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Sphere
   m_TagString: NPC
   m_Icon: {fileID: 0}
