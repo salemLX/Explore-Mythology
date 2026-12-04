@@ -71,23 +71,9 @@ MonoBehaviour:
       - rid: 7302429067813585166
       - rid: 7302429067813585167
       - rid: 7302429067813585168
+      - rid: 364372754705416192
     m_RuntimeSettings:
-      m_List:
-      - rid: 7302429067813585131
-      - rid: 7302429067813585134
-      - rid: 7302429067813585136
-      - rid: 7302429067813585142
-      - rid: 7302429067813585144
-      - rid: 7302429067813585146
-      - rid: 7302429067813585149
-      - rid: 7302429067813585150
-      - rid: 7302429067813585151
-      - rid: 7302429067813585153
-      - rid: 7302429067813585156
-      - rid: 7302429067813585158
-      - rid: 7302429067813585159
-      - rid: 7302429067813585161
-      - rid: 7302429067813585162
+      m_List: []
   m_AssetVersion: 11
   m_ObsoleteDefaultVolumeProfile: {fileID: 0}
   m_RenderingLayerNames:
@@ -111,6 +97,10 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
+    - rid: 364372754705416192
+      type: {class: AlphaUpscaler/RuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
+      data:
+        m_AlphaUpscaleCS: {fileID: 7200000, guid: f10c23179af641eea368ee165b2e97cf, type: 3}
     - rid: 7302429067813585131
       type: {class: ScreenSpaceReflectionPersistentResources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:
