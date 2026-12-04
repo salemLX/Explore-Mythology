@@ -12,4 +12,6 @@ EditorBuildSettings:
     path: Assets/Scenes/2D Scenes/Tests_2D Arena.unity
     guid: 47397590ec78e7e4ab51a0649895de66
   m_configObjects:
-    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: d8145c08f19d53245a79e08d32ae6f3f, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 4333aa5cd77bda84a86d1519fafa1c0e, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 750f229ee3676c24a816d307233ead10, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 6b941bc10b4f2574eb022cde4ee00e2f, type: 2}

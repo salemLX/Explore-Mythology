@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6122450252568094043}
   - component: {fileID: 4898479631443006237}
   - component: {fileID: 7871215318568068321}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cow
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -136,7 +136,7 @@ GameObject:
   - component: {fileID: 2381129242419771387}
   - component: {fileID: 7017010529830056332}
   - component: {fileID: 6496660693583215032}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cow
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -151,7 +151,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2454536243614535138}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.03, y: 0.06, z: 4.11}
   m_LocalScale: {x: 0.36, y: 0.36, z: 0.36}
   m_ConstrainProportionsScale: 1
@@ -393,7 +393,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8427420783945102247}
   - component: {fileID: 3679436302994738911}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -449,7 +449,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4350464950905262310}
   - component: {fileID: 6998449105459629329}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Tail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -502,7 +502,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5804528378313549314}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cow armature
   m_TagString: NPC
   m_Icon: {fileID: 0}
@@ -535,7 +535,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1031575425690785793}
   - component: {fileID: 8357292349149818935}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
